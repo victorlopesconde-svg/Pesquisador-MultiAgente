@@ -1,0 +1,25 @@
+[project]
+name = "pesquisador-multiagente-langchain"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "victorlopesconde", email = "victorlopesconde@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "deepagents>=0.7.32",
+    "langchain>=1.4.6",
+    "langchain-google-genai>=4.4.2",
+    "langchain-tavily>=0.2.18",
+    "langgraph-cli[inmem]>=0.4.37",
+    "python-dotenv>=1.2.4",
+    "tavily>=1.1.0",
+]
+
+[project.scripts]
+pesquisador-multiagente-langchain = "pesquisador_multiagente_langchain:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
